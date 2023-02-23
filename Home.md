@@ -9,7 +9,15 @@ Uiteindelijke schets:
 
 # Bouwen
 In de bouwfase ben ik vooral bezig geweest met hoe de functies van de api werkten. Ik heb gekozen om de member avatar, member name en member nickname te laten zien. Dit is de code daarvoor:
+
 ![Schermopname (49)](https://user-images.githubusercontent.com/112855854/220890124-8e835b50-dd2a-48ec-abf4-85d1d91a31a2.png)
+
 Verder heb ik standaard HTML en CSS gebruikt om de squadpage te bouwen.
 # Integreren
+Ik heb een if-else functie toegevoegd bij het laten zien van de nicknames, zodat er bij degene zonder nickname niks wordt laten zien.
+
+![Schermopname (50)](https://user-images.githubusercontent.com/112855854/220893104-bb8967df-6546-4f54-adb1-e9942ca727f2.png)
+
+Ik heb mijn squadpage gepubliceerd met cyclic.sh 
 # Testen
+Na dit alles hebben we elkaars squadpages bekeken en hebben we gestemd op de page die we het best vonden, de page met de meeste stemmen is van https://github.com/RalphKocken/connect-your-tribe-squad-page
